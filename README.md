@@ -1,0 +1,2 @@
+# Django-School-Project
+Playstore
